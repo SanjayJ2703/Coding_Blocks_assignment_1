@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.hero {
+    background-image: url('brown-bg.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    text-align: center;
+    padding: 50px;
+    color: white;
+}
+
+.logo {
+    width: 100px;
+    cursor: pointer;
+}
+
+.features,
+.pricing,
+.contact,
+.media {
+    padding: 20px;
+}
+.features,
+.pricing {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    background-image: url('features-bg.jpg');
+    background-size: cover;
+    color: white;
+}
+
+button {
+    background-color: hsl(211, 100%, 50%);
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: lch(25.76% 31.12 276.43);
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    background-color: #333;
+    color: white;
+    padding: 10px;
+}
+
+@media screen and (max-width: 500px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+}
